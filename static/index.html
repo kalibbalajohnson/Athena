@@ -102,6 +102,7 @@ textarea::placeholder{color:var(--muted)}
 .note{max-width:780px;margin:8px auto 0;text-align:center;color:var(--muted);font-size:12.5px}
 
 @media (max-width:560px){
+  footer,body.empty footer{padding:6px 14px calc(10px + env(safe-area-inset-bottom,0px))}
   .chips{grid-template-columns:1fr}
   .ghost span{display:none}
   .bubble{max-width:90%}

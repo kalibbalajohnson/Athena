@@ -89,9 +89,9 @@ main{flex:1;overflow-y:auto;display:flex;flex-direction:column;scroll-behavior:s
 .err button{margin-top:8px;border:1px solid currentColor;background:none;border-radius:999px;padding:4px 14px;font-size:14px;color:inherit}
 
 footer{padding:6px 20px calc(clamp(36px,10vh,100px) + env(safe-area-inset-bottom,0px));transition:padding .3s ease}
-body.empty footer{padding-bottom:calc(clamp(40px,27vh,300px) + env(safe-area-inset-bottom,0px))}
+body.empty footer{padding-bottom:calc(clamp(32px,14vh,160px) + env(safe-area-inset-bottom,0px))}
 .composer{max-width:780px;margin:0 auto;display:flex;align-items:flex-end;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:8px 8px 8px 20px;box-shadow:var(--shadow);transition:border-color .15s,box-shadow .15s}
-.composer:focus-within{border-color:var(--accent);box-shadow:var(--shadow),0 0 0 4px var(--ring)}
+textarea:focus,textarea:focus-visible{outline:none;box-shadow:none}
 textarea{flex:1;border:0;outline:0;resize:none;background:none;color:var(--text);font:inherit;line-height:1.5;padding:8px 0;max-height:200px}
 textarea::placeholder{color:var(--muted)}
 #send{width:40px;height:40px;border:0;border-radius:50%;background:var(--grad);display:grid;place-items:center;flex:none;transition:transform .15s,opacity .15s}
